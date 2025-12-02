@@ -1,0 +1,105 @@
+//Air Conditioning
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<style>
+p{
+text-align:center;
+}
+</style>
+<body>
+<header style="position: sticky; top:0; z-index:999; background-color:white;">
+	<div class="row">
+		<div class="col-3"><img src="moranandsonslogo.jpg" alt="moranandsonslogo" style="position:relative; top:50%">
+        </div>
+		<div class="col-6"><h1 style="text-align:center; color:red; position:relative; top:50%">Moran & Sons</h1>
+        </div>
+		<div class="col-3">
+			<button type="button" onclick="window.location.href = 'https://www.moranandsonshvac.com/contact-us/';" style="position:relative; display: block; margin-left: auto; margin-right: auto; top: 50%; width: 50%; background-color:red; color:white; font-size:20px; border:none; border-radius:25px;">Contact Us
+        	</button>
+    	</div>
+	</div>
+	<br></br>
+</header>
+
+
+<!-- A grey horizontal navbar that becomes vertical on small screens -->
+<nav class="navbar navbar-expand-sm bg-dark justify-content-center">
+  <ul class="navbar-nav">
+    <li class="nav-item">
+      <a class="nav-link" href="https://www.moranandsonshvac.com/home/" style="color:white">Home</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="https://www.moranandsonshvac.com/air-conditioning/" style="color:white">Air Conditioning</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="https://www.moranandsonshvac.com/heating/" style="color:white">Heating</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="https://www.moranandsonshvac.com/water-heaters/" style="color:white">Water Heaters</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="https://www.moranandsonshvac.com/boilers/" style="color:white">Boilers</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="https://www.moranandsonshvac.com/contact-us/" style="color:white">Contact Us</a>
+    </li>
+  </ul>
+</nav>
+<h3 style="text-align:center">We Will Help You Keep Your Cool</h3>
+<h5 style="text-align:center">Schedule AC repair services in Carol Stream, IL and DuPage County</h5>
+<p style="text-align:center">Hire Moran & Sons if your air conditioner is not working the way it should. We can draw on years of experience to fix your AC unit efficiently, for a price you can afford. You will have a comfortable home in no time when you call Moran & Sons for AC repair, installation and maintenance services.</p>
+<p style="text-align:center">Call 847-642-9827 to get a free project estimate. You can also call us for 24-hour emergency service.</p>
+<h5 style="text-align:left">Complete AC services you can count on</h5>
+<ul>
+	<li>Air Conditioning Installation</li>
+    <li>Air Conditioning Repair</li>
+    <li>Air Conditioning Maintenance</li>
+    <li>Coil and Blower Cleaning</li>
+    <li>Filter Replacement</li>
+    <li>Condenser Cleaning</li>
+    <li>Programmable Thermostats</li>
+    <li>Wi-Fi Thermostats Installs</li>
+    <li>Emergency Response</li>
+</ul>
+<p style="text-align:left">We do a complete clean and check (CNC), we will advise and recommend any changes that need to be made, if any.</p>
+<p style="text-align:left">Schedule an appointment with Moran & Sons today. We serve residents of Carol Stream, IL and surrounding areas.</p>
+<button type="button">Contact Us!</button>
+<br></br>
+  <div class="d-grid">
+  <button type="button" style="background-color:blue; color:white;" onclick="window.location.href = 'https://www.moranandsonshvac.com/contact-us/';">Contact Us ></button>
+</div>
+<div class="row">
+  <div class="col"style="background-color:gray"><img src="flag.png" alt="Evan flag"></div>
+  <div class="col" style="text-align:center;  border-left: 2px solid white; background-color:gray"><p>MORAN & SONS</p>
+
+<pre>Phone
+(847) 642-9827
+
+Hours
+Monday: 8:00am - 6:00pm
+Tuesday: 8:00am - 6:00pm
+Wednesday: 8:00am - 6:00pm
+Thursday: 8:00am - 6:00pm
+Friday: 8:00am - 6:00pm
+Saturday: by appointment only
+Sunday: Closed
+
+Location
+Carol Stream, Illinois</pre></div>
+</div>
+<img src="moranandsonsfulllogo.jpg" alt="moranandsonsfulllogo" style="position:relative; left:40%">
+<footer>
+<p style="background-color:gray; text-align:left;">©Moran & Sons, all rights reserved <a href="https://www.facebook.com/MORANANDSONSHVAC/">
+<i class="fa fa-facebook-official" style="font-size:36px; position:relative; left 75%;"></i>
+</a></p>
+</footer>
+</body>
+</html>
