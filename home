@@ -1,0 +1,155 @@
+//home
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<style>
+p{
+text-align:center;
+}
+</style>
+<body>
+<header style="position: sticky; top:0; z-index:999; background-color:white;">
+	<div class="row">
+		<div class="col-3"><img src="moranandsonslogo.jpg" alt="moranandsonslogo" style="position:relative; top:50%">
+        </div>
+		<div class="col-6"><h1 style="text-align:center; color:red; position:relative; top:50%">Moran & Sons</h1>
+        </div>
+		<div class="col-3">
+			<button type="button" onclick="window.location.href = 'https://www.moranandsonshvac.com/contact-us/';" style="position:relative; display: block; margin-left: auto; margin-right: auto; top: 50%; width: 50%; background-color:red; color:white; font-size:20px; border:none; border-radius:25px;">Contact Us
+        	</button>
+    	</div>
+	</div>
+	<br></br>
+</header>
+
+
+<!-- A grey horizontal navbar that becomes vertical on small screens -->
+<nav class="navbar navbar-expand-sm bg-dark justify-content-center">
+  <ul class="navbar-nav">
+    <li class="nav-item">
+      <a class="nav-link" href="https://www.moranandsonshvac.com/home/" style="color:white">Home</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="https://www.moranandsonshvac.com/air-conditioning/" style="color:white">Air Conditioning</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="https://www.moranandsonshvac.com/heating/" style="color:white">Heating</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="https://www.moranandsonshvac.com/water-heaters/" style="color:white">Water Heaters</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="https://www.moranandsonshvac.com/boilers/" style="color:white">Boilers</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="https://www.moranandsonshvac.com/contact-us/" style="color:white">Contact Us</a>
+    </li>
+  </ul>
+</nav>
+
+<!-- Carousel -->
+<div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+  <!-- Indicators/dots -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+  </div>
+  
+  <!-- The slideshow/carousel -->
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="la.jpg" alt="Los Angeles" class="d-block" style="width:100%">
+      <div class="carousel-caption">
+        <h3>Do Not Put Up With A Faulty HVAC Unit Any Longer</h3>
+        <p>Trust Moran and Sons For AC And Heating Repair</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="chicago.jpg" alt="Chicago" class="d-block" style="width:100%">
+      <div class="carousel-caption">
+        <h3>Enjoy Reliable Hot Water In Your Home Again</h3>
+        <p>Call To Schedule Service In Carol Stream, IL And The Dupage County Area</p>
+      </div> 
+    </div>
+  </div>
+  
+  <!-- Left and right controls/icons -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+
+<h2 style="text-align:center; color:blue; border-bottom: 2px solid gray; padding: 10px;">Your Carol Stream HVAC Expert</h2>
+<div style="padding:10px">
+<p style="word-wrap: normal; width: 400px; display: block; margin-left: auto; margin-right: auto; width: 50%;">Thank you for visiting the website of Moran and Sons. As the premier HVAC services company for the DuPage area, we offer local solutions for your heating, Air conditioning, and refrigeration concerns. Available for HVAC work of any size or shape, we promise to complete a job that meets or exceeds all your expectations.</p>
+
+<p style="word-wrap: normal; width: 400px; display: block; margin-left: auto; margin-right: auto; width: 50%;"><b>A Friendly Team</b> - When Moran and Sons come to your property, you can rest assured that you will be met as a valued customer, complete with courtesy, professionalism, and full respect for you and your location.</p>
+
+<p style="word-wrap: normal; width: 400px; display: block; margin-left: auto; margin-right: auto; width: 50%;"><b>Professional Knowledge</b> - At Moran and Sons, we believe in having the right tools to do both simples to complicated HVAC work. As such, we are trained extensively and have vast experience that informs every decision on the job.</p>
+
+<p style="word-wrap: normal; width: 400px; display: block; margin-left: auto; margin-right: auto; width: 50%;"><b>Budget Prices</b> - We deliver our outstanding HVAC services without the inflated costs. We can find any equipment for any budget along with financing. Our work is competitive with any other HVAC provider.</p>
+</div>
+
+<h3 style="text-align:center; border-bottom: 2px solid gray; padding: 10px;">What We Do</h3>
+<div class="row">
+  <div class="col"><img src="la.jpg" alt="Los Angeles" style="position: relative; width: 100%"> <button type="button" class="btn btn-primary" style="position: relative; left:30%;">Heating</button></div>
+  <div class="col"><img src="la.jpg" alt="Los Angeles" style="position: relative; width: 100%"> <button type="button" class="btn btn-primary" style="position: relative; left:10%;">Air Conditioning</button></div>
+  <div class="col"><img src="la.jpg" alt="Los Angeles" style="position: relative; width: 100%"> <button type="button" class="btn btn-primary" style="position: relative; left:30%;">Water Heaters</button></div>
+  <div class="col"><img src="la.jpg" alt="Los Angeles" style="position: relative; width: 100%"> <button type="button" class="btn btn-primary" style="position: relative; left:30%;">Boilers</button></div>
+</div>
+<br></br>
+
+<h3 style="text-align:center; border-bottom: 2px solid gray; padding: 10px;">Why Us</h3>
+<div style="padding: 10px">
+<div class="row row-cols-2">
+  <div class="col"><h3 style="text-align:center">HVAC Experience</h3><p>Knowing how to fix the various makes and models of heating, air conditioning, and boiler equipment takes experience – something Moran and Sons has. Active in the DuPage County area for years, we know all the tricks of the trade as well and have developed our own techniques as well.</p></div>
+  
+  <div class="col"><h3 style="text-align:center">Quick And Effective Work</h3><p>When you contact us for a new water heater install, furnace or air conditioning repair or another service, you can rest assured that we will show up ready to work and get the job done efficiently. Your hours are valuable, so choose us as your company that is effective with your time.</p></div>
+  
+  <div class="col"><h3 style="text-align:center">Competitive Rates</h3><p>Compare Moran and Sons to other HVAC firms in the area and you will see that the prices of all our services are well within reason. However, what the prices will not tell you is the superior customer service included in every job we do.<p></div>
+  
+  <div class="col"><h3 style="text-align:center">Neighborly Service</h3><p>Being a local fixture for HVAC work in DuPage county, we are your neighbor, more than just a tagline – our family knows your family. At Moran and Sons, you will get professional treatment and our work will always be complete and of the highest standard.</p></div>
+</div>
+</div>
+  <div class="d-grid">
+  <button type="button" style="background-color:blue; color:white;" onclick="window.location.href = 'https://www.moranandsonshvac.com/contact-us/';">Contact Us ></button>
+</div>
+<div class="row">
+  <div class="col"style="background-color:gray"><img src="flag.png" alt="Evan flag"></div>
+  <div class="col" style="text-align:center;  border-left: 2px solid white; background-color:gray"><p>MORAN & SONS</p>
+
+<pre>Phone
+(847) 642-9827
+
+Hours
+Monday: 8:00am - 6:00pm
+Tuesday: 8:00am - 6:00pm
+Wednesday: 8:00am - 6:00pm
+Thursday: 8:00am - 6:00pm
+Friday: 8:00am - 6:00pm
+Saturday: by appointment only
+Sunday: Closed
+
+Location
+Carol Stream, Illinois</pre></div>
+</div>
+<img src="moranandsonsfulllogo.jpg" alt="moranandsonsfulllogo" style="position:relative; left:40%">
+<footer>
+<p style="background-color:gray; text-align:left;">©Moran & Sons, all rights reserved <a href="https://www.facebook.com/MORANANDSONSHVAC/">
+<i class="fa fa-facebook-official" style="font-size:36px; position:relative; left 75%;"></i>
+</a></p>
+</footer>
+</body>
+</html>
